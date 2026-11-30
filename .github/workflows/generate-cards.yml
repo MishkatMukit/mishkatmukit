@@ -37,10 +37,19 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           output_path: profile/tetris-graph.svg
 
+      - name: Update daily activity log
+        run: |
+          TODAY=$(TZ=Asia/Dhaka date +%F)
+          if [ ! -f daily-activity.md ]; then
+            echo "# Daily activity" > daily-activity.md
+            echo "" >> daily-activity.md
+          fi
+          grep -q "$TODAY" daily-activity.md || echo "- $TODAY - Daily activity log" >> daily-activity.md
+
       - name: Commit generated cards
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/
+          git config user.name "Mishkat Mahabub"
+          git config user.email "174929266+MishkatMukit@users.noreply.github.com"
+          git add profile/ daily-activity.md
           git diff --staged --quiet || git commit -m "chore: update profile cards"
           git push
