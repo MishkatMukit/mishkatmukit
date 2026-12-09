@@ -53,7 +53,7 @@
   <rect x="84" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="84" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="84" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="84" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="84" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="98" y="0" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" keyTimes="0.0000;0.1000;0.2000;0.3000" values="#ebedf0;#216e39;#216e39;#ebedf0" /></rect>
   <rect x="98" y="14" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" keyTimes="0.0000;0.2000;0.3000;0.4000" values="#ebedf0;#216e39;#216e39;#ebedf0" /></rect>
   <rect x="98" y="28" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" keyTimes="0.0000;0.3000;0.4000;0.5000" values="#ebedf0;#216e39;#216e39;#ebedf0" /></rect>
@@ -171,8 +171,8 @@
   <rect x="322" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="322" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="322" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="322" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c4)" />
-  <rect x="322" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="322" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="322" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="336" y="0" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="1.5s" keyTimes="0.0000;0.0909;0.1818;0.2727" values="#ebedf0;#216e39;#216e39;#ebedf0" /></rect>
   <rect x="336" y="14" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="1.5s" keyTimes="0.0000;0.1818;0.2727;0.3636" values="#ebedf0;#216e39;#216e39;#ebedf0" /></rect>
   <rect x="336" y="28" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="1.5s" keyTimes="0.0000;0.2727;0.3636;0.4545" values="#ebedf0;#216e39;#216e39;#ebedf0" /></rect>
@@ -194,7 +194,7 @@
   <rect x="364" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="364" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="364" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="378" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="378" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="378" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="378" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="378" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
@@ -212,24 +212,24 @@
   <rect x="406" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="406" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="406" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="406" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
+  <rect x="406" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
   <rect x="406" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="406" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="420" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="420" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
-  <rect x="420" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="420" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="420" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="420" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="420" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
+  <rect x="420" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
   <rect x="420" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="420" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="434" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="434" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="434" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="434" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="434" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="434" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="434" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="434" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="448" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c4)" />
+  <rect x="448" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
   <rect x="448" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="448" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="448" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
@@ -239,19 +239,19 @@
   <rect x="462" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="462" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="462" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="462" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="462" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="462" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="462" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
-  <rect x="462" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
-  <rect x="476" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c4)" />
-  <rect x="476" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c4)" />
+  <rect x="462" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
+  <rect x="462" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="476" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
+  <rect x="476" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
   <rect x="476" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="476" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="476" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="476" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="476" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
-  <rect x="490" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
-  <rect x="490" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="476" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
+  <rect x="490" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="490" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="490" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="490" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="490" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
@@ -292,8 +292,8 @@
   <rect x="560" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="560" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="560" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="574" y="0" width="11" height="11" rx="2" ry="2" fill="#40c463"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.1111;0.2222" values="#40c463;#216e39;#40c463" /></rect>
-  <rect x="574" y="14" width="11" height="11" rx="2" ry="2" fill="#40c463"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.2222;0.3333" values="#40c463;#216e39;#40c463" /></rect>
+  <rect x="574" y="0" width="11" height="11" rx="2" ry="2" fill="#9be9a8"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.1111;0.2222" values="#9be9a8;#216e39;#9be9a8" /></rect>
+  <rect x="574" y="14" width="11" height="11" rx="2" ry="2" fill="#9be9a8"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.2222;0.3333" values="#9be9a8;#216e39;#9be9a8" /></rect>
   <rect x="574" y="28" width="11" height="11" rx="2" ry="2" fill="#9be9a8"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.3333;0.4444" values="#9be9a8;#216e39;#9be9a8" /></rect>
   <rect x="574" y="42" width="11" height="11" rx="2" ry="2" fill="#9be9a8"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.4444;0.5556" values="#9be9a8;#216e39;#9be9a8" /></rect>
   <rect x="574" y="56" width="11" height="11" rx="2" ry="2" fill="#9be9a8"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.5556;0.6667" values="#9be9a8;#216e39;#9be9a8" /></rect>
@@ -311,8 +311,8 @@
   <rect x="602" y="28" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.3333;0.4444" values="#ebedf0;#216e39;#ebedf0" /></rect>
   <rect x="602" y="42" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.4444;0.5556" values="#ebedf0;#216e39;#ebedf0" /></rect>
   <rect x="602" y="56" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.5556;0.6667" values="#ebedf0;#216e39;#ebedf0" /></rect>
-  <rect x="602" y="70" width="11" height="11" rx="2" ry="2" fill="#30a14e"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.6667;0.7778" values="#30a14e;#216e39;#30a14e" /></rect>
-  <rect x="602" y="84" width="11" height="11" rx="2" ry="2" fill="#216e39"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.7778;0.8889" values="#216e39;#216e39;#216e39" /></rect>
+  <rect x="602" y="70" width="11" height="11" rx="2" ry="2" fill="#40c463"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.6667;0.7778" values="#40c463;#216e39;#40c463" /></rect>
+  <rect x="602" y="84" width="11" height="11" rx="2" ry="2" fill="#30a14e"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.7778;0.8889" values="#30a14e;#216e39;#30a14e" /></rect>
   <rect x="616" y="0" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.1111;0.2222" values="#ebedf0;#216e39;#ebedf0" /></rect>
   <rect x="616" y="14" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.2222;0.3333" values="#ebedf0;#216e39;#ebedf0" /></rect>
   <rect x="616" y="28" width="11" height="11" rx="2" ry="2" fill="#ebedf0"><animate attributeName="fill" calcMode="discrete" dur="6.5s" repeatCount="1" fill="freeze" begin="3s" keyTimes="0.0000;0.3333;0.4444" values="#ebedf0;#216e39;#ebedf0" /></rect>
@@ -324,9 +324,9 @@
   <rect x="630" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="630" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="630" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="630" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="630" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="630" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="630" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="630" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="644" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="644" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="644" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
@@ -342,11 +342,11 @@
   <rect x="658" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="658" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="672" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="672" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="672" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="672" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="672" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="672" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="672" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
+  <rect x="672" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
   <rect x="672" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="686" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="686" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
@@ -354,11 +354,11 @@
   <rect x="686" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="686" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="686" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="686" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c4)" />
+  <rect x="686" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
   <rect x="700" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="700" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="700" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="700" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="700" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="700" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="700" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="700" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
@@ -371,5 +371,6 @@
   <rect x="714" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="728" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="728" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="728" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
+  <rect x="728" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c4)" />
+  <rect x="728" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
 </svg>
