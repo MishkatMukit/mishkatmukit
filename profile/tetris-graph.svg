@@ -205,7 +205,7 @@
   <rect x="392" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="392" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="392" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="392" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="392" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="392" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="392" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="406" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
@@ -222,7 +222,7 @@
   <rect x="420" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="420" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="420" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="434" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
+  <rect x="434" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
   <rect x="434" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="434" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="434" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
@@ -243,7 +243,7 @@
   <rect x="462" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="462" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="462" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="476" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="476" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="476" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="476" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="476" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
@@ -339,7 +339,7 @@
   <rect x="658" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="658" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="658" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
-  <rect x="658" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
+  <rect x="658" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="658" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="672" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="672" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
@@ -347,7 +347,7 @@
   <rect x="672" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="672" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="672" y="70" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="672" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c3)" />
+  <rect x="672" y="84" width="11" height="11" rx="2" ry="2" fill="var(--c2)" />
   <rect x="686" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="686" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
   <rect x="686" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
@@ -372,5 +372,6 @@
   <rect x="728" y="0" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="728" y="14" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
   <rect x="728" y="28" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
-  <rect x="728" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c0)" />
+  <rect x="728" y="42" width="11" height="11" rx="2" ry="2" fill="var(--c4)" />
+  <rect x="728" y="56" width="11" height="11" rx="2" ry="2" fill="var(--c1)" />
 </svg>
